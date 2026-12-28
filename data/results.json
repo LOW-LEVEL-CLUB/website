@@ -1,0 +1,9 @@
+[
+  {"id":3429,"name":"idktheCTF","place":5,"teams":610,"start":"2026-12-26","end":"2026-12-28"},
+  {"id":3472,"name":"BackdoorCTF","place":166,"teams":974,"start":"2026-12-19","end":"2026-12-20"},
+  {"id":3369,"name":"cruXipher, BITS Hyderabad","place":106,"teams":389,"start":"2026-10-23","end":"2026-10-25"},
+  {"id":3340,"name":"HITCON CTF","place":264,"teams":754,"start":"2026-10-23","end":"2026-10-25"},
+  {"id":3207,"name":"Hack.lu CTF","place":134,"teams":278,"start":"2026-10-23","end":"2026-10-25"},
+  {"id":3377,"name":"RSTCON CTF","place":279,"teams":434,"start":"2026-10-23","end":"2026-10-25"},
+  {"id":3279,"name":"DEADFACE CTF","place":75,"teams":989,"start":"2026-10-17","end":"2026-10-19"}
+]

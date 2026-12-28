@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.lowlevelclub.online" }],
+      "destination": "https://lowlevelclub.online/$1",
+      "permanent": true
+    }
+  ]
+}
