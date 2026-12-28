@@ -23,11 +23,7 @@ The page leads with the best placing for the size of the field, so a better resu
 
 ## Putting it online
 
-The site is on Vercel, in the project `lowlevelclub`. To publish what is in this folder:
-
-```bash
-vercel deploy --prod
-```
+Push to `main`. Vercel (project `lowlevelclub`) builds this repository and publishes it within a minute or so.
 
 The domain is registered at Spaceship. Its DNS needs two records, `A @ 76.76.21.21` and `A www 76.76.21.21`; the www
 address then redirects to the main one (`vercel.json`). To move to another static host, serve `out/` and name the new host
