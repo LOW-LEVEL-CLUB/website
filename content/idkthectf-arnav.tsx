@@ -1,24 +1,20 @@
 import { A, C, Code, Diagram, H2, Img, LI, P, Q, UL } from "@/components/writeup";
 import { Flag } from "@/components/Flag";
+import type { Writeup } from "./writeups";
 
-export type Writeup = {
-    slug: string;
-    title: string;
-    category: string;
-    excerpt: string;
-    description: string; // for search engines and link previews
-    body: React.ReactNode;
-};
+const author = { name: "Arnav Garg", url: "https://arnavgarg.in" };
 
-/** The author's own site, where these were first published under the same slugs. */
-export const original = "https://arnavgarg.in/blog/idkthectf";
+/** Where these were first published, under the same slugs. */
+const original = "https://arnavgarg.in/blog/idkthectf";
 
 /** idktheCTF 2026, written by Arnav Garg. Images and solvers are in public/writeups/<slug>/. */
-export const writeups: Writeup[] = [
+export const arnav: Writeup[] = [
     {
         slug: "handoff",
         title: "handoff",
         category: "Pwn",
+        author,
+        original: `${original}/handoff`,
         excerpt: "a pwn challenge with no binary, just a port and a side channel.",
         description:
             "Writeup for handoff, an idktheCTF 2026 pwn challenge with no binary: the HOF2 protocol, a race and a Flush+Reload cache timing side channel.",
@@ -104,6 +100,8 @@ slot = max(range(8), key=hits.__getitem__)`}</Code>
         slug: "annoying-notes",
         title: "Annoying Notes",
         category: "Web",
+        author,
+        original: `${original}/annoying-notes`,
         excerpt: "web cache deception, crlf injection and a bot that kept closing the page.",
         description:
             "Writeup for Annoying Notes, an idktheCTF 2026 web challenge: web cache deception, CRLF header injection to XSS past nosniff, and leaking data through the cache.",
@@ -234,6 +232,8 @@ X-Content-Type-Options:test%0d%0a
         slug: "hash-puzzles-10-eightfold",
         title: "Hash Puzzles 10 Eightfold",
         category: "Hash Puzzles",
+        author,
+        original: `${original}/hash-puzzles-10-eightfold`,
         excerpt: "8 hashes that xor to 0, with wagner's algorithm.",
         description:
             "Writeup for Hash Puzzles 10 (Eightfold) from idktheCTF 2026: finding 8 truncated SHA-256 hashes that XOR to zero with Wagner's generalised birthday algorithm.",
@@ -411,6 +411,8 @@ attempt 1: 1 lists, first has 2`}</Code>
         slug: "hash-puzzles-11-sixteen-lanes",
         title: "Hash Puzzles 11 Sixteen Lanes",
         category: "Hash Puzzles",
+        author,
+        original: `${original}/hash-puzzles-11-sixteen-lanes`,
         excerpt: "twice the lanes and more bits, but easier than eightfold.",
         description:
             "Writeup for Hash Puzzles 11 (Sixteen Lanes) from idktheCTF 2026: a 16-list generalised birthday problem over 96-bit hashes with a non-zero XOR target.",
@@ -572,6 +574,8 @@ attempt 1: 1 lists, first has 18`}</Code>
         slug: "m1crosoft",
         title: "M1cro$oft",
         category: "Rev",
+        author,
+        original: `${original}/m1crosoft`,
         excerpt: "a spreadsheet that turned out to be a circuit with 14266 gates.",
         description:
             "Writeup for M1cro$oft (m1crosoft.xlsx), an idktheCTF 2026 rev challenge: a spreadsheet that is really a logic circuit, solved by simulating it in C.",
@@ -789,6 +793,8 @@ attempt 1: 1 lists, first has 18`}</Code>
         slug: "cold-storage",
         title: "Cold Storage",
         category: "Boot2root",
+        author,
+        original: `${original}/cold-storage`,
         excerpt: "a fake backup appliance, the same path bug twice and a stripped index auditor.",
         description:
             "Writeup for Cold Storage, an idktheCTF 2026 boot2root challenge: path traversal past a prefix check, decoding an ARX index and releasing the approved export.",
@@ -921,6 +927,8 @@ verify CS-2041-43`}</Code>
         slug: "cold-storage-revenge",
         title: "Cold Storage Revenge",
         category: "Boot2root",
+        author,
+        original: `${original}/cold-storage-revenge`,
         excerpt: "the sequel to cold storage, with more identities and a torn up message.",
         description:
             "Writeup for Cold Storage Revenge, an idktheCTF 2026 boot2root challenge: chained path traversal, CRC32 fragment reassembly and a forged receipt.",
@@ -1034,6 +1042,8 @@ st = rol(st, 7) ^ (p >> 23)`}</Code>
         slug: "entropy",
         title: "entropy",
         category: "Misc/Forensics",
+        author,
+        original: `${original}/entropy`,
         excerpt: "a 312mb capture, 2 missing storage nodes and clocks that don't agree.",
         description:
             "Writeup for entropy, an idktheCTF 2026 forensics challenge: Reed-Solomon recovery from a pcap, rANS decoding and an inverse Walsh-Hadamard transform.",
@@ -1155,6 +1165,8 @@ amber    723.070`}</Code>
         slug: "infinite-compression",
         title: "Infinite Compression",
         category: "Crypto",
+        author,
+        original: `${original}/infinite-compression`,
         excerpt: "reading 64 bytes out of a file that unpacks to 10^42 bytes.",
         description:
             "Writeup for Infinite Compression, an idktheCTF 2026 crypto challenge: random access into a 2752-byte grammar-compressed file that unpacks to 1.39 x 10^42 bytes.",
@@ -1240,6 +1252,8 @@ for i: s=(s*0x100000001B3+h[i%32]+i+0x9E3779B97F4A7C15) mod 2^256; index=s mod r
         slug: "optimizationfast",
         title: "optimizationfast",
         category: "Rev",
+        author,
+        original: `${original}/optimizationfast`,
         excerpt: "running a cellular automaton backwards.",
         description:
             "Writeup for optimizationfast, an idktheCTF 2026 rev challenge: inverting a shift register and a Critters automaton on the Margolus neighborhood.",

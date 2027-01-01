@@ -33,13 +33,13 @@ export default function Privacy() {
 
         <h2>Links to other sites</h2>
         <p>
-          Our results and the team page link to CTFtime, and the write-ups link to their author&rsquo;s site. Once you follow a link, that site&rsquo;s own privacy policy
+          Our results and the team page link to CTFtime, and the write-ups link to their authors&rsquo; pages. Once you follow a link, that site&rsquo;s own privacy policy
           applies. Nothing from other sites loads on our pages before you click.
         </p>
 
         <h2>If you are named here</h2>
         <p>
-          The handles on the team page come from our public CTFtime page. If yours is there and you want it changed or
+          The handles on the team page come from our public CTFtime page, and write-ups carry the name their author uses. If yours is there and you want it changed or
           removed, tell us and we will do it.
         </p>
 

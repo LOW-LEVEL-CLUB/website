@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { writeups } from "@/content/idkthectf";
+import { writeups } from "@/content/writeups";
 import { site } from "@/data/site";
 
 export const dynamic = "force-static";

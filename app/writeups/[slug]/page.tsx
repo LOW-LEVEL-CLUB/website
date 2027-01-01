@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/Page";
-import { original, writeups } from "@/content/idkthectf";
+import { writeups } from "@/content/writeups";
 import { pageMeta } from "@/lib/meta";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -20,14 +20,15 @@ export async function generateMetadata(props: Props) {
 }
 
 export default async function WriteupPage(props: Props) {
-  const { slug, title, category, body } = await find(props);
+  const { title, category, author, original, pdf, body } = await find(props);
   return (
     <Page>
       <article>
         <h1 className="text-4xl leading-tight font-bold wrap-anywhere sm:text-6xl">{title}</h1>
         <p className="mt-4 mb-10 text-lg text-ice/70">
-          {category}, idktheCTF 2026. Written by Arnav Garg, and also on{" "}
-          <a href={`${original}/${slug}`} className="link">arnavgarg.in</a>.
+          {category}, idktheCTF 2026. Written by <a href={author.url} className="link">{author.name}</a>
+          {original && <>, and also on <a href={original} className="link">{new URL(original).hostname}</a></>}.
+          {pdf && <> <a href={pdf} className="link">Read it as a PDF</a></>}
         </p>
         {body}
       </article>
