@@ -14,6 +14,7 @@ pnpm build    # writes the finished site to out/
 |---|---|
 | Domain, tagline, contact email, footer links, the text for each head | `data/site.ts` |
 | Team members, with an optional name and what they play | `data/team.ts` |
+| Write-ups | `content/idkthectf.tsx`, with images and solvers in `public/writeups/<slug>/` |
 | Privacy policy | `app/privacy/page.tsx`. Update it, and its date, if you ever add analytics, forms or embeds |
 | Results | run `pnpm sync`, which reads them from CTFtime into `data/results.json` |
 | An event's name, or hide it | `data/results.json`: edit `"name"`, or add `"hidden": true`. `pnpm sync` keeps both |

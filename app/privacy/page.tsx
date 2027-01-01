@@ -9,7 +9,7 @@ export default function Privacy() {
     <Page>
       <article className="prose">
         <h1>Privacy policy</h1>
-        <p className="text-ice/70">Last changed on 28 December 2026.</p>
+        <p className="text-ice/70">Last changed on 1 January 2027.</p>
 
         <p>
           This website is a few static pages about {site.name}. It has no accounts, forms, ads, analytics or
@@ -33,7 +33,7 @@ export default function Privacy() {
 
         <h2>Links to other sites</h2>
         <p>
-          Our results and the team page link to CTFtime. Once you follow a link, that site&rsquo;s own privacy policy
+          Our results and the team page link to CTFtime, and the write-ups link to their author&rsquo;s site. Once you follow a link, that site&rsquo;s own privacy policy
           applies. Nothing from other sites loads on our pages before you click.
         </p>
 

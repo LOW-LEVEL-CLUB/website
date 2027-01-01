@@ -13,6 +13,7 @@ export function Footer({ home = false }: { home?: boolean }) {
         <span className="text-ice/70">BITS Pilani, Pilani Campus</span>
       </p>
       <nav aria-label="Links" className="flex flex-wrap gap-x-6 gap-y-2 text-ice/70">
+        <Link href="/writeups/" className="link py-2">Write-ups</Link>
         <Link href="/team/" className="link py-2">Team</Link>
         {site.links.map(({ label, href }) => (
           <a key={href} href={href} className="link py-2">{label}</a>

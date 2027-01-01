@@ -14,6 +14,7 @@ export function Page({ children }: { children: React.ReactNode }) {
         </Link>
         <nav aria-label="Pages" className="flex gap-x-6 text-ice/70">
           <Link href="/#results" className="link py-2">Results</Link>
+          <Link href="/writeups/" className="link py-2">Write-ups</Link>
           <Link href="/team/" className="link py-2">Team</Link>
         </nav>
       </header>
